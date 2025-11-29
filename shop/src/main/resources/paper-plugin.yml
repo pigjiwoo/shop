@@ -1,0 +1,4 @@
+name: shop
+version: '1.0'
+main: org.examdd.shop.Shop
+api-version: '1.21'
